@@ -1,0 +1,132 @@
+/* Import font chữ Quicksand tròn trịa, dễ thương từ Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    /* Nền màu hồng nhạt có họa tiết chấm bi chìm mờ ảo */
+    background-color: #ffe6ea;
+    background-image: radial-gradient(#ffb6c1 1.5px, transparent 1.5px);
+    background-size: 25px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #5a4b4d; /* Chữ màu nâu nhạt thay vì đen để trông mềm mại hơn */
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 25px; /* Bo góc cực tròn */
+    box-shadow: 0 15px 35px rgba(255, 138, 161, 0.2); /* Bóng đổ màu hồng nhạt */
+    width: 100%;
+    max-width: 400px;
+    border: 3px solid #ffccd5; /* Viền hồng pastel */
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ff758f; /* Tiêu đề màu hồng đậm hơn chút */
+    font-size: 28px;
+    font-weight: 700;
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ff9fb2;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ffe1e6;
+    border-radius: 15px; /* Bo góc ô nhập liệu */
+    font-size: 15px;
+    color: #5a4b4d;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Hiệu ứng khi bấm vào ô nhập liệu */
+.form-group input:focus {
+    border-color: #ff758f;
+    box-shadow: 0 0 8px rgba(255, 117, 143, 0.3);
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff758f;
+    color: white;
+    border: none;
+    border-radius: 25px; /* Nút bấm hình viên thuốc */
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: transform 0.2s, background-color 0.2s;
+    box-shadow: 0 4px 10px rgba(255, 117, 143, 0.3);
+}
+
+/* Hiệu ứng nảy lên nhẹ khi di chuột vào nút */
+.btn:hover {
+    background-color: #ff5c77;
+    transform: translateY(-3px); 
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.link-text {
+    text-align: center;
+    margin-top: 20px;
+    display: block;
+    color: #ff9fb2;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+/* Gạch chân lượn sóng khi di chuột vào link */
+.link-text:hover {
+    color: #ff758f;
+    text-decoration: underline wavy #ff758f; 
+}
+
+.msg {
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 12px;
+    border-radius: 15px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.success { 
+    background-color: #e8f8f5; 
+    color: #20c997; 
+    border: 2px solid #a3e4d7;
+}
+
+.error { 
+    background-color: #fdedf0; 
+    color: #ff4d6d; 
+    border: 2px solid #ffb3c1;
+}
